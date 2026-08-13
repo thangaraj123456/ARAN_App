@@ -1,0 +1,6 @@
+{
+  "name": "ARAN - Legal & Safety Assistant",
+  "description": "ARAN (அரண்) is an AI-powered Legal Awareness and Personal Safety Assistant providing accurate legal information under Indian Law, emergency SOS, document analysis, and Tamil/English safety guidance.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
