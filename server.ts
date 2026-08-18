@@ -1,4 +1,5 @@
 import express from 'express';
+import cors from 'cors';
 import path from 'path';
 import dotenv from 'dotenv';
 import { GoogleGenAI } from '@google/genai';
@@ -8,6 +9,8 @@ import { VERIFIED_LEGAL_DATABASE } from './src/data/legalDatabase';
 dotenv.config();
 
 const app = express();
+app.use(cors());
+app.use(express.json());
 const PORT = 3000;
 
 app.use(express.json({ limit: '15mb' }));
